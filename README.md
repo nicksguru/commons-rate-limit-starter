@@ -52,6 +52,34 @@ To browse the API documentation, click [here](https://nicks.guru/commons/commons
 This software adheres to the BDD (Behavior-Driven Development) approach. See module usage examples in Cucumber
 test [scenarios](src/test/resources/cucumber/) and [steps](src/test/java/guru/nicks/cucumber/).
 
+### Usage Examples
+
+Copy-paste-ready boilerplate for the classes of this module, one page per class (docs mirror the package structure).
+
+#### `guru.nicks.commons.ratelimit` — rate limiting
+
+| Class | Purpose |
+|---|---|
+| [RateLimit](docs/guru/nicks/commons/ratelimit/RateLimit.md) | Bucket4j bucket configuration and bucket key resolution per input data |
+
+#### `guru.nicks.commons.ratelimit.config` — auto-configuration
+
+| Class | Purpose |
+|---|---|
+| [CommonsRateLimitAutoConfiguration](docs/guru/nicks/commons/ratelimit/config/CommonsRateLimitAutoConfiguration.md) | Registers Redis-backed Bucket4j `ProxyManager` and `RateLimitService` beans |
+
+#### `guru.nicks.commons.ratelimit.impl` — implementations
+
+| Class | Purpose |
+|---|---|
+| [RateLimitServiceImpl](docs/guru/nicks/commons/ratelimit/impl/RateLimitServiceImpl.md) | Distributed rate limiting: consumes one token per call, throws HTTP 429 on exhaustion |
+
+#### `guru.nicks.commons.ratelimit.service` — service interfaces
+
+| Class | Purpose |
+|---|---|
+| [RateLimitService](docs/guru/nicks/commons/ratelimit/service/RateLimitService.md) | Applies a `RateLimit` to input data; throws `RateLimitExceededException` when the limit is exhausted |
+
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.

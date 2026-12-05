@@ -58,35 +58,34 @@ Copy-paste-ready boilerplate for the classes of this module, one page per class 
 
 #### `guru.nicks.commons.ratelimit` — rate limiting
 
-| Class | Purpose |
-|---|---|
+| Class                                                       | Purpose                                                                |
+|-------------------------------------------------------------|------------------------------------------------------------------------|
 | [RateLimit](docs/guru/nicks/commons/ratelimit/RateLimit.md) | Bucket4j bucket configuration and bucket key resolution per input data |
 
 #### `guru.nicks.commons.ratelimit.config` — auto-configuration
 
-| Class | Purpose |
-|---|---|
+| Class                                                                                                              | Purpose                                                                     |
+|--------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
 | [CommonsRateLimitAutoConfiguration](docs/guru/nicks/commons/ratelimit/config/CommonsRateLimitAutoConfiguration.md) | Registers Redis-backed Bucket4j `ProxyManager` and `RateLimitService` beans |
 
 #### `guru.nicks.commons.ratelimit.impl` — implementations
 
-| Class | Purpose |
-|---|---|
+| Class                                                                                  | Purpose                                                                               |
+|----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
 | [RateLimitServiceImpl](docs/guru/nicks/commons/ratelimit/impl/RateLimitServiceImpl.md) | Distributed rate limiting: consumes one token per call, throws HTTP 429 on exhaustion |
 
 #### `guru.nicks.commons.ratelimit.service` — service interfaces
 
-| Class | Purpose |
-|---|---|
+| Class                                                                             | Purpose                                                                                              |
+|-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
 | [RateLimitService](docs/guru/nicks/commons/ratelimit/service/RateLimitService.md) | Applies a `RateLimit` to input data; throws `RateLimitExceededException` when the limit is exhausted |
 
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
 
-🚀 Full support for 10+ top coding tools such as Claude Code, Cursor, Cline, Kilo Code, Roo Code, Sweep AI - starting at
-just $3 per month. **[Subscribe now](https://z.ai/subscribe?ic=FQFBJRY7RM)** and take advantage of the limited-time
-offer.
+🚀 Full support for 10+ top coding tools such as Claude Code, Cursor, Cline, Kilo Code, Roo Code.
+**[Subscribe now](https://z.ai/subscribe?ic=FQFBJRY7RM)** and take advantage of the limited-time offer.
 
 ![score](assets/glm47-score.png)
 

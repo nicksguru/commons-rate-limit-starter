@@ -27,7 +27,9 @@ public class RateLimitServiceImpl implements RateLimitService {
     @Override
     public <T> void limit(T data, RateLimit<T> rateLimit) {
         checkNotNull(rateLimit, "rate limit");
-        String key = checkNotBlank(rateLimit.resolveBucketKey(data), "bucket key");
+        // the scope prefix prevents two different RateLimit definitions producing the same key from sharing one bucket
+        String key = checkNotBlank(rateLimit.getBucketKeyScope(), "bucket key scope")
+                + ":" + checkNotBlank(rateLimit.resolveBucketKey(data), "bucket key");
 
         // not 'debug' because key names may contain sensitive information, such as phone numbers
         if (log.isTraceEnabled()) {
